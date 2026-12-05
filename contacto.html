@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contáctanos | Ruta Viva Viajes</title>
+<link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="css/estilos.css" rel="stylesheet"></head>
+<body><header>
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Ruta Viva Viajes</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+      <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+      <li class="nav-item"><a class="nav-link" href="nosotros.html">Sobre nosotros</a></li>
+      <li class="nav-item"><a class="nav-link" href="productos.html">Destinos</a></li>
+      <li class="nav-item"><a class="nav-link active" href="contacto.html">Contáctanos</a></li>
+      <li class="nav-item"><a class="nav-link" href="index.html#sitios">Sitios de interés</a></li>
+      <li class="nav-item ms-lg-3"><button id="btnSesion" type="button" class="btn btn-sol btn-sm" data-bs-toggle="modal" data-bs-target="#modalLogin">Iniciar sesión</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+</header>
+<!-- Ventana modal de inicio de sesión -->
+<div class="modal fade" id="modalLogin" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <form id="formLogin" novalidate>
+      <div class="modal-header"><h5 class="modal-title">Iniciar sesión</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body">
+        <div class="mb-3"><label class="form-label" for="lUser">Usuario</label><input id="lUser" class="form-control" required></div>
+        <div class="mb-3"><label class="form-label" for="lPass">Contraseña</label><input id="lPass" type="password" class="form-control" required></div>
+        <div id="lError" class="alert alert-danger d-none py-2">Usuario o contraseña incorrectos.</div>
+        <p class="small text-muted mb-0">Usuario de prueba: <b>admin</b> / <b>1234</b></p>
+      </div>
+      <div class="modal-footer justify-content-between"><a href="registro.html?nuevo=1">¿No tienes cuenta? Regístrate</a><button class="btn btn-tropico">Entrar</button></div>
+    </form>
+  </div></div>
+</div>
+<div class="page-header"><div class="container"><h1>Contáctanos</h1><p class="mb-0">Cuéntanos a dónde quieres ir y te respondemos en menos de 24 horas.</p></div></div>
+<section class="seccion"><div class="container"><div class="row justify-content-center"><div class="col-lg-7">
+<div id="okContacto" class="alert alert-success d-none">Mensaje enviado. Te escribiremos pronto.</div>
+<form id="formContacto" class="card card-body p-4" novalidate>
+ <div class="mb-3"><label class="form-label" for="cNombre">Nombre</label><input id="cNombre" class="form-control" required><div class="invalid-feedback">Escribe tu nombre.</div></div>
+ <div class="row"><div class="col-md-6 mb-3"><label class="form-label" for="cCorreo">Correo</label><input id="cCorreo" type="email" class="form-control" required><div class="invalid-feedback">Ingresa un correo válido.</div></div>
+ <div class="col-md-6 mb-3"><label class="form-label" for="cTel">Teléfono</label><input id="cTel" type="tel" class="form-control" pattern="[0-9 +]{7,15}" required><div class="invalid-feedback">Ingresa entre 7 y 15 dígitos.</div></div></div>
+ <div class="mb-3"><label class="form-label" for="cMsg">Mensaje</label><textarea id="cMsg" rows="4" class="form-control" required></textarea><div class="invalid-feedback">Cuéntanos qué necesitas.</div></div>
+ <button class="btn btn-tropico btn-lg">Enviar mensaje</button>
+</form></div></div></div></section>
+<footer class="py-4 mt-4"><div class="container d-md-flex justify-content-between">
+  <span>© 2026 Ruta Viva Viajes · Medellín, Colombia</span><span>info@rutavivaviajes.co · +57 300 000 0000</span></div></footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/funciones.js"></script></body></html>

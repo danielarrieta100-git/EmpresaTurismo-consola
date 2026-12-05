@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Destinos | Ruta Viva Viajes</title>
+<link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="css/estilos.css" rel="stylesheet"></head>
+<body><header>
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Ruta Viva Viajes</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+      <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+      <li class="nav-item"><a class="nav-link" href="nosotros.html">Sobre nosotros</a></li>
+      <li class="nav-item"><a class="nav-link active" href="productos.html">Destinos</a></li>
+      <li class="nav-item"><a class="nav-link" href="contacto.html">Contáctanos</a></li>
+      <li class="nav-item"><a class="nav-link" href="index.html#sitios">Sitios de interés</a></li>
+      <li class="nav-item ms-lg-3"><button id="btnSesion" type="button" class="btn btn-sol btn-sm" data-bs-toggle="modal" data-bs-target="#modalLogin">Iniciar sesión</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+</header>
+<!-- Ventana modal de inicio de sesión -->
+<div class="modal fade" id="modalLogin" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <form id="formLogin" novalidate>
+      <div class="modal-header"><h5 class="modal-title">Iniciar sesión</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body">
+        <div class="mb-3"><label class="form-label" for="lUser">Usuario</label><input id="lUser" class="form-control" required></div>
+        <div class="mb-3"><label class="form-label" for="lPass">Contraseña</label><input id="lPass" type="password" class="form-control" required></div>
+        <div id="lError" class="alert alert-danger d-none py-2">Usuario o contraseña incorrectos.</div>
+        <p class="small text-muted mb-0">Usuario de prueba: <b>admin</b> / <b>1234</b></p>
+      </div>
+      <div class="modal-footer justify-content-between"><a href="registro.html?nuevo=1">¿No tienes cuenta? Regístrate</a><button class="btn btn-tropico">Entrar</button></div>
+    </form>
+  </div></div>
+</div>
+<div class="page-header"><div class="container"><h1>Destinos y paquetes</h1><p class="mb-0">Precios por persona, en pesos colombianos.</p></div></div>
+<section class="seccion pb-0"><div class="container">
+<div id="carrusel" class="carousel slide carousel-fade rounded-4 overflow-hidden" data-bs-ride="carousel"><div class="carousel-inner">
+<div class="carousel-item active"><img src="img/carrusel-cartagena.jpg" class="d-block w-100" alt="Cartagena de Indias"><div class="carousel-caption"><h3>Cartagena de Indias</h3></div></div>
+<div class="carousel-item "><img src="img/carrusel-valle-cocora.jpg" class="d-block w-100" alt="Valle del Cocora, Quindío"><div class="carousel-caption"><h3>Valle del Cocora, Quindío</h3></div></div>
+<div class="carousel-item "><img src="img/carrusel-guatape.jpg" class="d-block w-100" alt="Guatapé y el Peñol"><div class="carousel-caption"><h3>Guatapé y el Peñol</h3></div></div>
+</div><button class="carousel-control-prev" data-bs-target="#carrusel" data-bs-slide="prev" aria-label="Anterior"><span class="carousel-control-prev-icon"></span></button>
+<button class="carousel-control-next" data-bs-target="#carrusel" data-bs-slide="next" aria-label="Siguiente"><span class="carousel-control-next-icon"></span></button></div></div></section>
+<section class="seccion"><div class="container"><h2 class="titulo-seccion">Nuestros paquetes</h2><div class="row g-4">
+<div class="col-md-6 col-lg-4"><div class="card h-100"><img src="img/cartagena.jpg" class="card-img-top" alt="Cartagena y las Islas del Rosario"><div class="card-body d-flex flex-column"><h3 class="h5">Cartagena y las Islas del Rosario</h3><p>Ciudad amurallada, día de playa en las Islas del Rosario y cena en Getsemaní. Incluye vuelo desde Medellín.</p><div class="mt-auto d-flex justify-content-between align-items-center"><span class="precio">$1.850.000</span><a href="contacto.html" class="btn btn-tropico btn-sm">Cotizar</a></div></div></div></div>
+<div class="col-md-6 col-lg-4"><div class="card h-100"><img src="img/eje-cafetero.jpg" class="card-img-top" alt="Eje Cafetero 3 días"><div class="card-body d-flex flex-column"><h3 class="h5">Eje Cafetero 3 días</h3><p>Finca cafetera, Valle del Cocora y Salento. Transporte y hospedaje incluidos.</p><div class="mt-auto d-flex justify-content-between align-items-center"><span class="precio">$980.000</span><a href="contacto.html" class="btn btn-tropico btn-sm">Cotizar</a></div></div></div></div>
+<div class="col-md-6 col-lg-4"><div class="card h-100"><img src="img/guatape.jpg" class="card-img-top" alt="Guatapé y el Peñol"><div class="card-body d-flex flex-column"><h3 class="h5">Guatapé y el Peñol</h3><p>Subida a La Piedra, paseo en lancha y almuerzo típico. Salida desde Medellín.</p><div class="mt-auto d-flex justify-content-between align-items-center"><span class="precio">$210.000</span><a href="contacto.html" class="btn btn-tropico btn-sm">Cotizar</a></div></div></div></div>
+<div class="col-md-6 col-lg-4"><div class="card h-100"><img src="img/san-andres.jpg" class="card-img-top" alt="San Andrés 5 días"><div class="card-body d-flex flex-column"><h3 class="h5">San Andrés 5 días</h3><p>Mar de siete colores, Johnny Cay y snorkel. Vuelo y hotel todo incluido.</p><div class="mt-auto d-flex justify-content-between align-items-center"><span class="precio">$2.400.000</span><a href="contacto.html" class="btn btn-tropico btn-sm">Cotizar</a></div></div></div></div>
+<div class="col-md-6 col-lg-4"><div class="card h-100"><img src="img/santa-marta.jpg" class="card-img-top" alt="Santa Marta y Tayrona"><div class="card-body d-flex flex-column"><h3 class="h5">Santa Marta y Tayrona</h3><p>Caminata guiada por el parque y noche en la playa. Incluye entradas.</p><div class="mt-auto d-flex justify-content-between align-items-center"><span class="precio">$1.350.000</span><a href="contacto.html" class="btn btn-tropico btn-sm">Cotizar</a></div></div></div></div>
+<div class="col-md-6 col-lg-4"><div class="card h-100"><img src="img/capurgana.jpg" class="card-img-top" alt="Capurganá 4 días"><div class="card-body d-flex flex-column"><h3 class="h5">Capurganá 4 días</h3><p>Playas tranquilas del Chocó, caminatas por la selva hasta Sapzurro y snorkel. Traslado en lancha incluido.</p><div class="mt-auto d-flex justify-content-between align-items-center"><span class="precio">$1.450.000</span><a href="contacto.html" class="btn btn-tropico btn-sm">Cotizar</a></div></div></div></div>
+</div></div></section>
+<section class="seccion pt-0"><div class="container"><h2 class="titulo-seccion">Galería de viajeros</h2><div class="row g-3 galeria">
+<div class="col-6 col-md-3"><img src="img/galeria-cartagena-centro.jpg" alt="Calle del centro histórico de Cartagena"></div>
+<div class="col-6 col-md-3"><img src="img/galeria-valle-cocora.jpg" alt="Palmas de cera del Valle del Cocora"></div>
+<div class="col-6 col-md-3"><img src="img/galeria-playa-blanca.jpg" alt="Playa Blanca"></div>
+<div class="col-6 col-md-3"><img src="img/galeria-salento.jpg" alt="Calle de Salento, Quindío"></div>
+<div class="col-6 col-md-3"><img src="img/galeria-san-andres.jpg" alt="Muelle en San Andrés"></div>
+<div class="col-6 col-md-3"><img src="img/galeria-rodadero.jpg" alt="Playa de El Rodadero, Santa Marta"></div>
+<div class="col-6 col-md-3"><img src="img/galeria-tayrona-roca.jpg" alt="Playa del Parque Tayrona"></div>
+<div class="col-6 col-md-3"><img src="img/galeria-tayrona-sendero.jpg" alt="Sendero en el Parque Tayrona"></div>
+</div></div></section>
+<footer class="py-4 mt-4"><div class="container d-md-flex justify-content-between">
+  <span>© 2026 Ruta Viva Viajes · Medellín, Colombia</span><span>info@rutavivaviajes.co · +57 300 000 0000</span></div></footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/funciones.js"></script></body></html>
